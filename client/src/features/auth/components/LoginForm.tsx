@@ -13,6 +13,7 @@ import {
   FormMessage,
 } from "@/features/shared/components/ui/Form";
 import Input from "@/features/shared/components/ui/Input";
+import Link from "@/features/shared/components/ui/Link";
 import { useToast } from "@/features/shared/hooks/useToast";
 import { router, trpc } from "@/router";
 
@@ -94,6 +95,11 @@ export function LoginForm() {
         >
           {loginMutation.isPending ? "Logging in..." : "Login"}
         </Button>
+        <div className="flex justify-center">
+          <Link to="/register" variant="ghost">
+            Don't have an account? Register
+          </Link>
+        </div>
       </form>
     </Form>
   );
